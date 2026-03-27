@@ -96,6 +96,24 @@ const ConsolidatedBoardConfig = ({ boardConfigs }: ConsolidatedBoardConfigProps)
       return;
     }
 
+    // Validate that the selected size is valid for the current board/layout combination
+    // This prevents errors when switching boards before state fully resets
+    const availableSizes = boardConfigs.sizes[`${selectedBoard}-${selectedLayout}`] || [];
+    const sizeIsValid = availableSizes.some(s => s.id === selectedSize);
+    if (!sizeIsValid) {
+      setPreviewBoardDetails(null);
+      return;
+    }
+
+    // Validate that the selected sets are valid for this configuration
+    const availableSets = boardConfigs.sets[`${selectedBoard}-${selectedLayout}-${selectedSize}`] || [];
+    const availableSetIds = new Set(availableSets.map(s => s.id));
+    const setsAreValid = selectedSets.every(setId => availableSetIds.has(setId));
+    if (!setsAreValid) {
+      setPreviewBoardDetails(null);
+      return;
+    }
+
     try {
       const detailsKey = `${selectedBoard}-${selectedLayout}-${selectedSize}-${selectedSets.join(',')}`;
       const cachedDetails = boardConfigs.details[detailsKey];

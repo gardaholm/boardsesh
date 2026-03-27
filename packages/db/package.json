@@ -55,7 +55,6 @@
     "db:create-test-user": "tsx scripts/create-test-user.ts"
   },
   "dependencies": {
-    "@boardsesh/shared-schema": "*",
     "@neondatabase/serverless": "1.0.2",
     "drizzle-orm": "^0.45.1",
     "postgres": "^3.4.8",
@@ -71,10 +70,14 @@
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
-    "next-auth": "^4.24.13"
+    "next-auth": "^4.24.13",
+    "@boardsesh/shared-schema": "*"
   },
   "peerDependenciesMeta": {
     "next-auth": {
+      "optional": true
+    },
+    "@boardsesh/shared-schema": {
       "optional": true
     }
   }

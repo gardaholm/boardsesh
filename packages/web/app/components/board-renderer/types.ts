@@ -33,8 +33,8 @@ export interface HeatmapData {
 
 // If adding more boards be sure to increment the DB version number for indexeddb
 export const supported_boards: BoardName[] = MOONBOARD_ENABLED
-  ? ['kilter', 'tension', 'moonboard']
-  : ['kilter', 'tension'];
+  ? ['kilter', 'tension', 'moonboard', 'decoy', 'touchstone', 'grasshopper']
+  : ['kilter', 'tension', 'decoy', 'touchstone', 'grasshopper'];
 
 // Mapping object for board-specific hold states
 export const HOLD_STATE_MAP: Record<
@@ -68,5 +68,36 @@ export const HOLD_STATE_MAP: Record<
     42: { name: 'STARTING', color: '#00FF00', displayColor: '#44FF44' }, // start
     43: { name: 'HAND', color: '#0000FF', displayColor: '#4444FF' }, // hand
     44: { name: 'FINISH', color: '#FF0000', displayColor: '#FF3333' }, // finish
+  },
+  // New Aurora boards - using same hold codes as Kilter (may need adjustment based on actual data)
+  decoy: {
+    42: { name: 'STARTING', color: '#00FF00' },
+    43: { name: 'HAND', color: '#00FFFF' },
+    44: { name: 'FINISH', color: '#FF00FF' },
+    45: { name: 'FOOT', color: '#FFA500' },
+    12: { name: 'STARTING', color: '#00FF00' },
+    13: { name: 'HAND', color: '#00FFFF' },
+    14: { name: 'FINISH', color: '#FF00FF' },
+    15: { name: 'FOOT', color: '#FFA500' },
+  },
+  touchstone: {
+    42: { name: 'STARTING', color: '#00FF00' },
+    43: { name: 'HAND', color: '#00FFFF' },
+    44: { name: 'FINISH', color: '#FF00FF' },
+    45: { name: 'FOOT', color: '#FFA500' },
+    12: { name: 'STARTING', color: '#00FF00' },
+    13: { name: 'HAND', color: '#00FFFF' },
+    14: { name: 'FINISH', color: '#FF00FF' },
+    15: { name: 'FOOT', color: '#FFA500' },
+  },
+  grasshopper: {
+    42: { name: 'STARTING', color: '#00FF00' },
+    43: { name: 'HAND', color: '#00FFFF' },
+    44: { name: 'FINISH', color: '#FF00FF' },
+    45: { name: 'FOOT', color: '#FFA500' },
+    12: { name: 'STARTING', color: '#00FF00' },
+    13: { name: 'HAND', color: '#00FFFF' },
+    14: { name: 'FINISH', color: '#FF00FF' },
+    15: { name: 'FOOT', color: '#FFA500' },
   },
 };

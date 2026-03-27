@@ -138,7 +138,7 @@ export type ParsedBoardRouteParametersWithUuid = ParsedBoardRouteParameters & {
 
 export type ClimbUuid = string;
 
-export type BoardName = 'kilter' | 'tension' | 'moonboard';
+export type BoardName = 'kilter' | 'tension' | 'moonboard' | 'decoy' | 'touchstone' | 'grasshopper';
 export type LayoutId = number;
 export type Angle = number;
 export type Size = number;

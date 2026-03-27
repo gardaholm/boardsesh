@@ -28,6 +28,25 @@ const STATE_TO_CODE: Record<BoardName, Partial<Record<HoldState, HoldCode>>> = {
     FINISH: 3,
     // No FOOT holds on MoonBoard
   },
+  // New Aurora boards - using same hold codes as Kilter
+  decoy: {
+    STARTING: 42,
+    HAND: 43,
+    FINISH: 44,
+    FOOT: 45,
+  },
+  touchstone: {
+    STARTING: 42,
+    HAND: 43,
+    FINISH: 44,
+    FOOT: 45,
+  },
+  grasshopper: {
+    STARTING: 42,
+    HAND: 43,
+    FINISH: 44,
+    FOOT: 45,
+  },
 };
 
 interface UseCreateClimbOptions {

@@ -4,7 +4,7 @@ import type { AuroraBoardName } from './api-wrappers/aurora/types';
  * Valid Aurora board names (boards that use Aurora API).
  * Centralized to avoid duplicating ['kilter', 'tension'] across API routes.
  */
-export const AURORA_BOARD_NAMES: AuroraBoardName[] = ['kilter', 'tension'];
+export const AURORA_BOARD_NAMES: AuroraBoardName[] = ['kilter', 'tension', 'decoy', 'touchstone', 'grasshopper'];
 
 /**
  * Check if a board name is a valid Aurora board (kilter or tension).
@@ -30,4 +30,4 @@ export const KILTER_HOMEWALL_PRODUCT_ID = 7;
  * Used in slug generation and URL utilities.
  * Matches patterns like "Kilter Board ..." or "Tension Board ..."
  */
-export const BOARD_NAME_PREFIX_REGEX = /^(kilter|tension)\s+board\s+/i;
+export const BOARD_NAME_PREFIX_REGEX = /^(kilter|tension|decoy|touchstone|grasshopper)\s*(board\s+)?/i;

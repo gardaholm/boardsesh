@@ -662,7 +662,7 @@ export const getPlaylistsBasePath = (pathname: string): string => {
   const oldStyleMatch = pathname.match(/^\/([^/]+)\/([^/]+)\/([^/]+)\/([^/]+)\/([^/]+)/);
   if (oldStyleMatch) {
     const [, boardName] = oldStyleMatch;
-    const validBoardNames: readonly string[] = ['kilter', 'tension', 'moonboard'] satisfies readonly BoardName[];
+    const validBoardNames: readonly string[] = ['kilter', 'tension', 'moonboard', 'decoy', 'touchstone', 'grasshopper'] satisfies readonly BoardName[];
     if (validBoardNames.includes(boardName)) {
       return `/${oldStyleMatch.slice(1, 6).join('/')}/playlists`;
     }
