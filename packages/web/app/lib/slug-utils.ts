@@ -36,7 +36,7 @@ export const getLayoutBySlug = async (board_name: BoardName, slug: string): Prom
   // Normalize the incoming slug by stripping board name prefix (for backward compatibility with old URLs)
   const normalizedSlug = slug
     .toLowerCase()
-    .replace(/^(kilter|tension|decoy|touchstone|grasshopper)-/, ''); // Strip board name prefix from URL slug
+    .replace(/^(kilter|tension|decoy|touchstone|grasshopper|moonboard)-/, ''); // Strip board name prefix from URL slug
 
   const layout = rows.find((l) => {
     if (!l.name) return false;

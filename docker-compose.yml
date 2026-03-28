@@ -9,7 +9,7 @@ services:
     volumes:
       - db_data:/var/lib/postgresql/pgdata
     ports:
-      - '5434:5432'
+      - '5432:5432'
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password
@@ -26,7 +26,7 @@ services:
       - PG_CONNECTION_STRING=postgres://postgres:password@postgres:5432/main
       - POSTGRES_DB=main
     ports:
-      - '4445:4444'
+      - '4444:4444'
     depends_on:
       postgres:
         condition: service_healthy
@@ -34,7 +34,7 @@ services:
   redis:
     image: redis:7-alpine
     ports:
-      - '6381:6379'
+      - '6379:6379'
     healthcheck:
       test: ['CMD', 'redis-cli', 'ping']
       interval: 5s
