@@ -8,7 +8,7 @@ interface BoardScrollSectionProps {
   title?: string;
   loading?: boolean;
   size?: 'default' | 'small';
-  children: React.ReactNode;
+  children?: React.ReactNode;
 }
 
 export default function BoardScrollSection({ title, loading, size = 'default', children }: BoardScrollSectionProps) {
